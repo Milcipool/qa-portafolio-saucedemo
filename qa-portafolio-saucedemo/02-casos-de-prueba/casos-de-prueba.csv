@@ -1,0 +1,6 @@
+﻿ID,Módulo,Título,Precondición,Pasos,Datos de prueba,Resultado esperado,Resultado obtenido,Estado,Prioridad,Bug relacionado
+CP-001,Login,Inicio de sesión con credenciales válidas,Estar en la página de login,"1. Escribir usuario 2. Escribir contraseña 3. Clic en Login",standard_user / secret_sauce,Entra a la página de productos (Products),,Pendiente,Alta,
+CP-002,Login,Inicio de sesión con usuario bloqueado,Estar en la página de login,"1. Escribir usuario 2. Escribir contraseña 3. Clic en Login",locked_out_user / secret_sauce,"No entra y muestra mensaje de usuario bloqueado",,Pendiente,Alta,
+CP-003,Login,Inicio de sesión con usuario vacío,Estar en la página de login,"1. Dejar usuario vacío 2. Escribir contraseña 3. Clic en Login",(vacío) / secret_sauce,"No entra y muestra mensaje de que el usuario es obligatorio",,Pendiente,Media,
+CP-004,,,,,,,,Pendiente,,
+CP-005,,,,,,,,Pendiente,,
